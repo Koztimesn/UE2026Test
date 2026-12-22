@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="kk">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>УЭ-2026 Тест</title>
+    <link rel="stylesheet" href="styles.css?v=5" />
+    <script>
+      try {
+        var saved = localStorage.getItem("theme");
+        var dark = saved ? saved === "dark" : window.matchMedia("(prefers-color-scheme: dark)").matches;
+        document.documentElement.dataset.theme = dark ? "dark" : "light";
+      } catch (e) {
+        document.documentElement.dataset.theme = "light";
+      }
+    </script>
+  </head>
+  <body>
+    <div class="app-shell">
+      <header class="hero">
+        <div>
+          <p class="kicker">Басқару және экономика негіздері бойынша тест</p>
+          <h1>УЭ-2026 Test Hub</h1>
+        </div>
+        <div class="hero-side">
+          <button class="theme-btn" id="themeToggle" type="button" role="switch" aria-checked="false" aria-label="Қараңғы тақырып"></button>
+          <div class="score-badge">
+            <span>187</span>
+            <small>сұрақ</small>
+          </div>
+        </div>
+      </header>
+
+      <nav class="nav-tabs" aria-label="Навигация">
+        <button class="nav-tab is-active" type="button" data-tab="test">Тест</button>
+        <button class="nav-tab" type="button" data-tab="sections">Бөлімдер</button>
+        <button class="nav-tab" type="button" data-tab="search">Іздеу</button>
+      </nav>
+
+      <main id="app"></main>
+    </div>
+
+    <script src="app.js?v=5"></script>
+  </body>
+</html>
